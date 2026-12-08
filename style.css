@@ -1,0 +1,252 @@
+
+
+/* ---------- 1. RÉINITIALISATION ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;   
+    background-color: #f4f6fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none; /* enleve le style"point"de basede la liste */
+}
+
+a { 
+    text-decoration: none;
+    color: #2563eb ;
+}
+
+/*  EN-TÊTE ET NAVIGATION  */
+.site-header {
+    background-color: #2563eb;
+    position: sticky;      /* reste en haut quand on defile */
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* MAIN */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section {
+    margin: 40px 0;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #2563eb;
+    display: inline-block;
+}
+
+h3 {
+    margin-bottom: 8px;
+}
+
+.intro {
+    margin-bottom: 20px;
+    color: #6b7280;
+}
+
+/*  PRÉSENTATION  */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;        /* pdp boribory bogosy */
+    object-fit: cover;
+    border: 5px solid #2563eb;
+}
+
+.subtitle {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/*  RÉSEAUX SOCIAUX  */
+.socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.socials a {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 2px solid #2563eb;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/*  GRID ET CARD */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card ul li {
+    padding: 3px 0;
+}
+
+.role {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/*  TAGS (centres d'intérêt, technologies)  */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags li {
+    background-color: #dbeafe;
+    color: #2563eb;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/*  PROJETS  */
+.project img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background-color: #e5e7eb;  
+}
+
+.meta {
+    color: #6b7280;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.label {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 18px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 6px;
+    transition: opacity 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* FOOTER */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #1f2937;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE (écrans de téléphone)  */
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
